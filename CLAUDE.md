@@ -53,6 +53,13 @@ run `just` to list them.
   release using the global changelog section as notes. Never run it without
   explicit user confirmation.
 
+### Commit scopes
+
+Commits follow Conventional Commits. Use the `ios` scope for iOS changes and the
+`android` scope for Android changes, for example `fix(ios): ...` or
+`build(android): ...`. A change touching both platforms is split into one commit
+per platform.
+
 ## Architecture
 
 ### iOS (`ios/BiangBiang Hanzi/`)
