@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/veeso/BiangBiangUI",
       "state" : {
-        "revision" : "a4308f552278d21a9105e2faa64bb78f10cb6dfc",
-        "version" : "0.5.1"
+        "revision" : "416a89023bbe6701f6a0bda8e2806860bd100975",
+        "version" : "0.5.2"
       }
     }
   ],
